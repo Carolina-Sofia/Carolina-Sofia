@@ -1,21 +1,43 @@
-# 👋 Hi, I'm Carolina 
+# 👋 Hi, I'm Carolina
 
-## About me
-- 💻 MSc in Materials and Manufacturing Engineering from DTU (Technical University of Denmark).
-- 🌟 Passionate about creativity, combining technical and artistic skills.
-- 🌍 Fun fact: I love to learn new languages! Fluent in English, Portuguese, French, and currently studying Japanese.
+## 🌸 About me
+
+- 💻 MSc in Materials and Manufacturing Engineering from DTU.
+- 👩‍💻 Currently studying Computer Science courses at Instituto Superior Técnico.
+- 🌐 I enjoy building websites and web applications, both for personal projects and real clients.
+- 🚀 Currently working on AnzolGuard, a cybersecurity startup selected for the Web Summit Startup Programme.
+- 🎨 I love combining creativity, design and technology.
+- 🌍 I also love learning languages! Portuguese 🇵🇹, English 🇬🇧, French 🇫🇷 and currently learning Japanese 🇯🇵.
 
 ## 🚀 Skills
-Here are some of the programming languages and technologies I’m familiar with:
 
-## 👨‍💻 Languages: 
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,python,c,matlab,sqlite,latex)](https://skillicons.dev)
+### 👩‍💻 Languages
 
-## ⚙️ Tools:
-[![My Skills](https://skillicons.dev/icons?i=git,github,visualstudio,nodejs,express,bootstrap)](https://skillicons.dev)<br><br>
+[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,python,c,sql,latex,assembly,matlab)](https://skillicons.dev)
 
+### 🌐 Web Development
 
-## 📫 Contact:
-💼 LinkedIn: [Carolina Bernardes Carvalho](https://www.linkedin.com/in/carolina-bernardes-carvalho-62674b179/) <br><br>
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,bootstrap)](https://skillicons.dev)
+
+### ⚙️ Tools
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode)](https://skillicons.dev)
+
+## 🧠 Currently learning
+
+- Algorithms & Data Structures
+- Computer Architecture
+- Databases
+- Software Engineering fundamentals
+
+## 🌱 What I'm working on
+
+🪻 **Malva Digital** — designing and developing websites for small businesses and creative projects.
+
+🎣 **AnzolGuard** — building a cybersecurity awareness platform focused on phishing simulations for SMEs.
+
+## 📫 Contact
+
+💼 [LinkedIn](https://www.linkedin.com/in/carolina-bernardes-carvalho-62674b179/)
 
 😊
