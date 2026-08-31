@@ -32,9 +32,9 @@
 
 ## 🌱 What I'm working on
 
-🪻 **Malva Digital** — designing and developing websites for small businesses and creative projects.
+🪻 **[Malva Digital](https://malvadigital.pt)**  — designing and developing websites for small businesses and creative projects
 
-🎣 **AnzolGuard** — building a cybersecurity awareness platform focused on phishing simulations for SMEs.
+🎣 **[AnzolGuard](https://www.anzolguard.com)**  —  a cybersecurity project I'm currently building and going to WebSummit with!!! 
 
 ## 📫 Contact
 
