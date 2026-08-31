@@ -13,7 +13,7 @@
 
 ### 👩‍💻 Languages
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,python,c,sql,latex,assembly,matlab)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,javascript,python,c,sqlite,latex,matlab)](https://skillicons.dev)
 
 ### 🌐 Web Development
 
