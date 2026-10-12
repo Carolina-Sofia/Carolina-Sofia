@@ -32,7 +32,7 @@
 
 ## 🌱 What I'm working on
 
-🪻 **[Malva Digital](https://malvadigital.pt)**  — designing and developing websites for small businesses and creative projects
+🪻 **[Malva Digital](https://malvadigital.com)**  — designing and developing websites for small businesses and creative projects
 
 🎣 **[AnzolGuard](https://www.anzolguard.com)**  —  a cybersecurity project I'm currently building and going to WebSummit with!!! 
 
