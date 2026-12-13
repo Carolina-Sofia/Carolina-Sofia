@@ -28,7 +28,7 @@
 - Algorithms & Data Structures
 - Computer Architecture
 - Databases
-- Software Engineering fundamentals
+- Computer Networks
 
 ## 🌱 What I'm working on
 
